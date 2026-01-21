@@ -1,0 +1,8 @@
+{
+  "enabledMcpjsonServers": [
+    "infranodus",
+    "brave-search",
+    "firecrawl"
+  ],
+  "_comment": "InfraNodus MCP 서버가 필요합니다. .mcp.json에 설정 후 이 파일을 settings.local.json으로 복사하세요."
+}

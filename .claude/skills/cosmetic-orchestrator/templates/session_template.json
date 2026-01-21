@@ -1,0 +1,175 @@
+{
+  "session_id": "",
+  "project_name": "",
+  "created_at": "",
+  "updated_at": "",
+  "current_phase": "initializing",
+  "status": "initializing",
+
+  "inputs": {
+    "brand_name": "",
+    "line_name": "",
+    "concept_keywords": "",
+    "product_ideas": [],
+    "target_market_hints": "",
+    "additional_notes": ""
+  },
+
+  "paths": {
+    "_comment": "모든 경로는 절대 경로로 정의됨. 에이전트는 이 경로를 그대로 사용해야 함.",
+    "workspace_root": "",
+    "project_root": "",
+    "phase_00": "",
+    "phase_01": "",
+    "phase_02": "",
+    "phase_03": "",
+    "templates": ""
+  },
+
+  "path_template": {
+    "_comment": "프로젝트 생성 시 아래 템플릿으로 paths가 자동 생성됨",
+    "workspace_root": "{workspace_root}",
+    "project_root": "{workspace_root}/sessions/{session_id}",
+    "phase_00": "{project_root}/phase-00_initial-exploration",
+    "phase_01": "{project_root}/phase-01_deep-research",
+    "phase_02": "{project_root}/phase-02_tech-dna-design",
+    "phase_03": "{project_root}/phase-03_product-strategy",
+    "templates": "{project_root}/_templates"
+  },
+
+  "agents": {
+    "_comment": "에이전트 프롬프트 파일 경로 (workspace_root 기준)",
+    "phase_0": ".claude/agents/cosmetic/phase_0_exploration_agent.md",
+    "phase_1": ".claude/agents/cosmetic/phase_1_deep_research_agent.md",
+    "phase_2": ".claude/agents/cosmetic/phase_2_tech_dna_agent.md",
+    "phase_3": ".claude/agents/cosmetic/phase_3_product_strategy_agent.md",
+    "infranodus_concept": ".claude/agents/cosmetic/infranodus_concept_agent.md",
+    "infranodus_innovation": ".claude/agents/cosmetic/infranodus_innovation_agent.md"
+  },
+
+  "checkpoints": {
+    "cp1_concept_direction": {
+      "status": "pending",
+      "presented_at": null,
+      "reviewed_at": null,
+      "decision": null,
+      "notes": "",
+      "modifications": []
+    },
+    "cp2_research_review": {
+      "status": "pending",
+      "presented_at": null,
+      "reviewed_at": null,
+      "decision": null,
+      "notes": "",
+      "modifications": []
+    },
+    "cp3_innovation_selection": {
+      "status": "pending",
+      "presented_at": null,
+      "reviewed_at": null,
+      "decision": null,
+      "selected_innovations": [],
+      "tech_dna_direction": "",
+      "notes": "",
+      "modifications": []
+    },
+    "cp4_tech_dna_approval": {
+      "status": "pending",
+      "presented_at": null,
+      "reviewed_at": null,
+      "decision": null,
+      "naming_selection": "",
+      "notes": "",
+      "modifications": []
+    },
+    "cp5_final_approval": {
+      "status": "pending",
+      "presented_at": null,
+      "reviewed_at": null,
+      "decision": null,
+      "notes": "",
+      "modifications": []
+    }
+  },
+
+  "phase_outputs": {
+    "phase_0": {
+      "status": "pending",
+      "started_at": null,
+      "completed_at": null,
+      "report_path": "",
+      "summary": "",
+      "artifacts": [],
+      "recommended_concept": "",
+      "research_topics": []
+    },
+    "phase_1": {
+      "status": "pending",
+      "started_at": null,
+      "completed_at": null,
+      "report_path": "",
+      "summary": "",
+      "artifacts": [],
+      "total_papers": 0,
+      "tech_dna_seeds": []
+    },
+    "infranodus_concept": {
+      "status": "pending",
+      "started_at": null,
+      "completed_at": null,
+      "knowledge_graph_url": "",
+      "topical_clusters": [],
+      "content_gaps": [],
+      "artifacts": []
+    },
+    "infranodus_innovation": {
+      "status": "pending",
+      "started_at": null,
+      "completed_at": null,
+      "report_path": "",
+      "innovation_ideas": [],
+      "tech_dna_seeds": [],
+      "top_recommendations": [],
+      "artifacts": []
+    },
+    "phase_2": {
+      "status": "pending",
+      "started_at": null,
+      "completed_at": null,
+      "report_path": "",
+      "summary": "",
+      "artifacts": [],
+      "naming_candidates": [],
+      "sku_proposal": []
+    },
+    "phase_3": {
+      "status": "pending",
+      "started_at": null,
+      "completed_at": null,
+      "report_path": "",
+      "summary": "",
+      "artifacts": [],
+      "total_products": 0,
+      "hero_product": ""
+    }
+  },
+
+  "human_interventions": [],
+
+  "metrics": {
+    "total_duration": "",
+    "phase_durations": {},
+    "checkpoint_wait_times": {},
+    "modifications_count": 0,
+    "rework_count": 0
+  },
+
+  "errors": [],
+
+  "metadata": {
+    "skill_version": "2.2",
+    "created_by": "cosmetic-orchestrator",
+    "path_standard": "absolute"
+  }
+}
